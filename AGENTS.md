@@ -43,6 +43,7 @@ IMPORTANT: Before any research or coding, match the task to the root `AGENTS.md`
 | Event bus architecture, ephemeral vs persistent subscriptions, queue integration for events, event workers | `packages/events/AGENTS.md` |
 | Adding cache to a module, tag-based invalidation, tenant-scoped caching, choosing strategy (memory/SQLite/Redis) | `packages/cache/AGENTS.md` |
 | Adding background workers, configuring concurrency (I/O vs CPU-bound), idempotent job processing, queue strategies | `packages/queue/AGENTS.md` |
+| Managing scheduled jobs, cron expressions, interval schedules, job execution logs, admin UI | `packages/scheduler/AGENTS.md` |
 | Adding onboarding wizard steps, tenant setup hooks (`onTenantCreated`/`seedDefaults`), welcome/invitation emails | `packages/onboarding/AGENTS.md` |
 | Adding static content pages (privacy policies, terms, legal pages) | `packages/content/AGENTS.md` |
 | Testing standalone apps with Verdaccio, publishing packages, canary releases, template scaffolding | `packages/create-app/AGENTS.md` |
@@ -93,6 +94,7 @@ All packages use the `@open-mercato/<package>` naming convention:
 | **search** | `@open-mercato/search` | When configuring search indexing (fulltext, vector, tokens) |
 | **ai-assistant** | `@open-mercato/ai-assistant` | When working on AI assistant or MCP server tools |
 | **content** | `@open-mercato/content` | When adding static content pages (privacy, terms, legal) |
+| **scheduler** | `@open-mercato/scheduler` | When adding scheduled jobs, cron/interval tasks, job execution tracking |
 | **onboarding** | `@open-mercato/onboarding` | When modifying setup wizards or tenant provisioning flows |
 
 ### Where to Put Code
