@@ -1,0 +1,69 @@
+{
+  "critical_management": {
+    "module": {
+      "title": "Zarzadzanie Kryzysowe",
+      "description": "Zarzadzanie kryzysowe z grupami, zadaniami, dokumentami i raportowaniem"
+    },
+    "severity": {
+      "low": "Niski",
+      "medium": "Sredni",
+      "high": "Wysoki",
+      "critical": "Krytyczny"
+    },
+    "status": {
+      "draft": "Szkic",
+      "active": "Aktywny",
+      "monitoring": "Monitorowanie",
+      "resolved": "Rozwiazany",
+      "closed": "Zamkniety"
+    },
+    "taskStatus": {
+      "pending": "Oczekujace",
+      "in_progress": "W trakcie",
+      "completed": "Zakonczone",
+      "cancelled": "Anulowane"
+    },
+    "priority": {
+      "low": "Niski",
+      "medium": "Sredni",
+      "high": "Wysoki",
+      "urgent": "Pilny"
+    },
+    "crises": {
+      "title": "Zdarzenia Kryzysowe",
+      "create": "Nowy Kryzys",
+      "createTitle": "Nowe Zdarzenie Kryzysowe",
+      "deleted": "Kryzys usuniety",
+      "notFound": "Kryzys nie znaleziony",
+      "backToList": "Powrot do listy kryzysow",
+      "searchPlaceholder": "Szukaj kryzysow...",
+      "columns": {
+        "title": "Tytul",
+        "severity": "Waznosc",
+        "status": "Status",
+        "location": "Lokalizacja",
+        "startDate": "Data rozpoczecia",
+        "createdAt": "Utworzono"
+      }
+    },
+    "groups": {
+      "title": "Grupy Kryzysowe",
+      "create": "Nowa Grupa",
+      "deleted": "Grupa usunieta",
+      "searchPlaceholder": "Szukaj grup..."
+    },
+    "tasks": {
+      "title": "Zadania Kryzysowe",
+      "create": "Nowe Zadanie",
+      "deleted": "Zadanie usuniete",
+      "viewAll": "Zobacz wszystkie zadania",
+      "searchPlaceholder": "Szukaj zadan..."
+    },
+    "documents": {
+      "title": "Dokumenty Kryzysowe",
+      "create": "Nowy Dokument",
+      "deleted": "Dokument usuniety",
+      "searchPlaceholder": "Szukaj dokumentow..."
+    }
+  }
+}

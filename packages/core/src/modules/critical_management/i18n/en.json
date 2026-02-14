@@ -1,0 +1,233 @@
+{
+  "critical_management": {
+    "module": {
+      "title": "Critical Management",
+      "description": "Crisis management with groups, tasks, documents, and reporting"
+    },
+    "severity": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "critical": "Critical"
+    },
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "monitoring": "Monitoring",
+      "resolved": "Resolved",
+      "closed": "Closed"
+    },
+    "taskStatus": {
+      "pending": "Pending",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "documentType": {
+      "report": "Report",
+      "procedure": "Procedure",
+      "map": "Map",
+      "evidence": "Evidence",
+      "other": "Other"
+    },
+    "reportType": {
+      "situation": "Situation Report",
+      "damage": "Damage Assessment",
+      "progress": "Progress Report",
+      "final": "Final Report"
+    },
+    "markerType": {
+      "incident": "Incident",
+      "resource": "Resource",
+      "hazard": "Hazard",
+      "evacuation": "Evacuation",
+      "checkpoint": "Checkpoint"
+    },
+    "groupMemberRole": {
+      "leader": "Leader",
+      "member": "Member",
+      "observer": "Observer"
+    },
+    "crises": {
+      "title": "Crisis Events",
+      "create": "New Crisis",
+      "createTitle": "New Crisis Event",
+      "deleted": "Crisis deleted",
+      "notFound": "Crisis not found",
+      "backToList": "Back to Crises",
+      "searchPlaceholder": "Search crises...",
+      "columns": {
+        "title": "Title",
+        "severity": "Severity",
+        "status": "Status",
+        "location": "Location",
+        "startDate": "Start Date",
+        "createdAt": "Created"
+      },
+      "filters": {
+        "severity": "Severity",
+        "status": "Status"
+      },
+      "form": {
+        "title": "Title",
+        "description": "Description",
+        "severity": "Severity",
+        "status": "Status",
+        "locationName": "Location Name",
+        "locationLat": "Latitude",
+        "locationLng": "Longitude",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "submit": "Create Crisis",
+        "success": "Crisis created",
+        "groups": {
+          "basic": "Basic Information",
+          "location": "Location",
+          "timing": "Timing"
+        }
+      },
+      "detail": {
+        "coordinates": "Coordinates",
+        "noTasks": "No tasks for this crisis.",
+        "noReports": "No reports for this crisis.",
+        "noMarkers": "No map markers for this crisis."
+      },
+      "tabs": {
+        "overview": "Overview",
+        "tasks": "Tasks",
+        "reports": "Reports",
+        "map": "Map"
+      }
+    },
+    "groups": {
+      "title": "Crisis Groups",
+      "create": "New Group",
+      "createTitle": "New Group",
+      "deleted": "Group deleted",
+      "searchPlaceholder": "Search groups...",
+      "columns": {
+        "name": "Name",
+        "description": "Description",
+        "createdAt": "Created"
+      },
+      "form": {
+        "name": "Name",
+        "description": "Description",
+        "submit": "Create Group",
+        "success": "Group created"
+      }
+    },
+    "tasks": {
+      "title": "Crisis Tasks",
+      "create": "New Task",
+      "createTitle": "New Task",
+      "deleted": "Task deleted",
+      "viewAll": "View All Tasks",
+      "searchPlaceholder": "Search tasks...",
+      "columns": {
+        "title": "Title",
+        "status": "Status",
+        "priority": "Priority",
+        "dueDate": "Due Date",
+        "createdAt": "Created"
+      },
+      "filters": {
+        "status": "Status",
+        "priority": "Priority"
+      },
+      "form": {
+        "title": "Title",
+        "description": "Description",
+        "priority": "Priority",
+        "dueDate": "Due Date",
+        "submit": "Create Task",
+        "success": "Task created"
+      }
+    },
+    "documents": {
+      "title": "Crisis Documents",
+      "create": "New Document",
+      "createTitle": "New Document",
+      "deleted": "Document deleted",
+      "searchPlaceholder": "Search documents...",
+      "columns": {
+        "title": "Title",
+        "type": "Type",
+        "fileName": "File",
+        "fileSize": "Size",
+        "createdAt": "Created"
+      },
+      "filters": {
+        "type": "Type"
+      },
+      "form": {
+        "title": "Title",
+        "description": "Description",
+        "type": "Type",
+        "fileName": "File Name",
+        "submit": "Create Document",
+        "success": "Document created"
+      }
+    },
+    "reports": {
+      "title": "Crisis Reports",
+      "columns": {
+        "title": "Title",
+        "type": "Type",
+        "createdAt": "Created"
+      }
+    },
+    "map": {
+      "columns": {
+        "label": "Label",
+        "type": "Type",
+        "coordinates": "Coordinates"
+      }
+    },
+    "search": {
+      "badge": {
+        "crisis": "Crisis",
+        "task": "Task",
+        "document": "Document"
+      }
+    },
+    "audit": {
+      "crises": {
+        "create": "Create crisis event",
+        "update": "Update crisis event",
+        "delete": "Delete crisis event"
+      },
+      "groups": {
+        "create": "Create crisis group",
+        "update": "Update crisis group",
+        "delete": "Delete crisis group"
+      },
+      "tasks": {
+        "create": "Create crisis task",
+        "update": "Update crisis task",
+        "delete": "Delete crisis task"
+      },
+      "documents": {
+        "create": "Create crisis document",
+        "update": "Update crisis document",
+        "delete": "Delete crisis document"
+      },
+      "reports": {
+        "create": "Create crisis report",
+        "update": "Update crisis report",
+        "delete": "Delete crisis report"
+      },
+      "mapMarkers": {
+        "create": "Create map marker",
+        "update": "Update map marker",
+        "delete": "Delete map marker"
+      }
+    }
+  }
+}
